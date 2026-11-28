@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "pm" do
-  version "0.68.0"
-  sha256 "10ed12bfecfedc94eee996bb72dd72c648c2db8fc29f7540c6ce20141c553499"
+  version "0.69.0"
+  sha256 "5cced9afc569f29296121af15c86fbdead441bb36afa67e2f601b98e63235361"
 
   url "https://github.com/shanberg/project-manager/releases/download/v#{version}/Folio-v#{version}.zip"
   name "Folio"
