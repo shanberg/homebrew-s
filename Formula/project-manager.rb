@@ -5,9 +5,9 @@
 class ProjectManager < Formula
   desc "CLI for PARA-style project creation with domain-based numbering"
   homepage "https://github.com/shanberg/project-manager"
-  url "https://github.com/shanberg/project-manager/releases/download/v0.70.1/project-manager-0.70.1.tar.gz"
-  sha256 "62cf98c1ffc9388b65ea8439a65f5ea23f461aa2ac9661a266149655cb7e780d"
-  version "0.70.1"
+  url "https://github.com/shanberg/project-manager/releases/download/v0.71.0/project-manager-0.71.0.tar.gz"
+  sha256 "a2c9e5fbbc34f16502684d5186e7e3741cc8ca100fba704d0295121b8296c36d"
+  version "0.71.0"
   head "https://github.com/shanberg/project-manager.git", branch: "main"
 
   def install
